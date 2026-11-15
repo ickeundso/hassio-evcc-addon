@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.319.0-use-ml.48
+
+- New: evcc records for every Viessmann room how old the last temperature
+  value from the cloud is, in seconds (history group `roomsensorage`). This
+  shows gaps in which a room sensor delivers no new values although its
+  status still reads connected.
+
 ## 0.319.0-use-ml.47
 
 - Fix: the Viessmann chart "Temperature at the thermostat head" is now
