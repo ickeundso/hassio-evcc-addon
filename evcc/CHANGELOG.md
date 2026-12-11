@@ -1,5 +1,19 @@
 # Changelog
 
+## 0.320.0-use-ml.49
+
+- Update: based on evcc 0.320.0 plus the upstream changes up to 8 December,
+  including 0.319.1 and the cross-origin fix for reverse proxies.
+- Change: editing or deleting charging sessions now requires a login, as in
+  upstream evcc.
+- Change: the battery mode "hold" is now called "holddischarge" in logs and
+  the API, as in upstream evcc.
+- Change: a hold of the home battery is only planned when the battery would
+  otherwise run short later (upstream logic), using our configured charge
+  and discharge efficiencies.
+- Change: the daily energy flow statistics use the configured battery
+  efficiency. Changing it rebuilds these statistics.
+
 ## 0.319.0-use-ml.48
 
 - New: evcc records for every Viessmann room how old the last temperature
