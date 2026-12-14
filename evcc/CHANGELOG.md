@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.320.0-use-ml.51
+
+- Fix: the heat pump panel now shows the circulation state.
+
 ## 0.320.0-use-ml.50
 
 - New: the heat pump panel shows whether the hot water circulation is switched
