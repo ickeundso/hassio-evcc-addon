@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.320.0-use-ml.50
+
+- New: the heat pump panel shows whether the hot water circulation is switched
+  on, with the start and end time of the running window. The state comes from
+  the schedule evcc writes, without an extra Viessmann API call.
+- Fix: a circulation trigger while the pump is already running is ignored. It
+  no longer extends the running window by another run time.
+
 ## 0.320.0-use-ml.49
 
 - Update: based on evcc 0.320.0 plus the upstream changes up to 8 December,
