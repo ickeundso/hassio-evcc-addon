@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.321.0-use-ml.53
+
+- Based on evcc 0.321.0.
+- The circulation icon on the heat pump panel turns on only when the heat pump
+  reports the circulation pump as running. The time shows the window evcc
+  wrote, so a grey icon with a time means the heat pump did not start the pump.
+- The circulation pump is recorded with its start and end and shown as its own
+  row in the room chart.
+
 ## 0.320.0-use-ml.51
 
 - Fix: the heat pump panel now shows the circulation state.
