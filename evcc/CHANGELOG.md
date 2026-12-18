@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.321.0-use-ml.54
+
+- Based on evcc 0.321.0.
+- Optimizer comparison: the actual values of runs whose plan ends in hourly
+  slots are recorded again. evcc corrects the runs stored since late October in
+  the background, 100 every 15 minutes, which takes about two days.
+
 ## 0.321.0-use-ml.53
 
 - Based on evcc 0.321.0.
